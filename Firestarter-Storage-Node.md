@@ -68,17 +68,7 @@ nano ~/.pipe-cli.json
 
 9️⃣ Put the Refer Code
 ```
-pipe referral apply SOMYAKAN-TQDP
-```
-
-1️⃣0️⃣ Generate Your Referral
-```
-pipe referral generate
-```
-
-1️⃣1️⃣ Check ur Referral Stats
-```
-pipe referral show
+pipe referral apply RAJ360-7UV0
 ```
 
 1️⃣2️⃣ Swap Sol (Devnet) to Pipe Network
